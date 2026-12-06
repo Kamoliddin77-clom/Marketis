@@ -1,0 +1,53 @@
+<span class="text-gray-300">To'lov chekini yuklang va 5 daqiqada qabul qiling.</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- User Info -->
+    <div class="card rounded-xl px-4 py-3 flex items-center justify-between text-xs text-gray-400">
+        <span id="userLabel">Foydalanuvchi: Mehmon</span>
+        <span class="text-emerald-400 font-semibold">Admin: @boyerkak</span>
+    </div>
+</main>
+
+
+<!-- Step-by-Step Order & Payment Modal -->
+<div id="orderModal" class="fixed inset-0 z-50 hidden bg-black/85 backdrop-blur-sm flex items-end sm:items-center justify-center">
+    <div class="bg-[#101814] border-t sm:border border-[#1E2E26] w-full max-w-md rounded-t-3xl sm:rounded-3xl p-5 space-y-4 max-h-[92vh] overflow-y-auto">
+        <div class="flex items-center justify-between">
+            <h3 id="modalTitle" class="text-base font-extrabold text-white">Buyurtma berish</h3>
+            <button onclick="closeModal()" class="p-1.5 rounded-full bg-[#1E2E26] text-gray-400"><i data-lucide="x" class="w-4 h-4"></i></button>
+        </div>
+
+        <!-- Package Selection -->
+        <div id="packageOptions" class="grid grid-cols-2 gap-2"></div>
+
+        <!-- Custom Stars Input (only for Stars) -->
+        <div id="customAmountBox" class="hidden">
+            <input type="number" id="customStars" placeholder="Boshqa miqdor (min: 50)" oninput="updateCustomStars()" class="w-full bg-[#070B09] border border-[#1E2E26] focus:border-emerald-500 rounded-xl px-3.5 py-2.5 text-xs text-white outline-none">
+        </div>
+
+        <!-- Target Username / Game ID -->
+        <div class="space-y-1">
+            <label id="targetLabel" class="text-[11px] text-gray-400 font-medium">Telegram @username kiriting</label>
+            <div class="relative">
+                <input type="text" id="targetInput" placeholder="@username" class="w-full bg-[#070B09] border border-[#1E2E26] focus:border-emerald-500 rounded-xl px-3.5 py-2.5 text-xs text-white outline-none">
+                <button id="selfFillBtn" onclick="fillSelf()" class="absolute right-2 top-1.5 text-[10px] bg-[#1E2E26] text-emerald-400 px-2 py-1 rounded-lg font-semibold">O'zimga</button>
+            </div>
+        </div>
+
+        <div class="bg-[#070B09] border border-emerald-500/30 rounded-2xl p-3.5 space-y-2.5">
+            <div class="flex items-center justify-between">
+                <span class="text-[11px] text-gray-400">To'lov summasi:</span>
+                <span id="finalPrice" class="text-sm font-extrabold text-emerald-400">9 550 so'm</span>
+            </div>
+            <div class="border-t border-[#1E2E26] pt-2.5 flex items-center justify-between">
+                <div>
+                    <div class="text-[10px] text-gray-400">UZCARD / HUMO KARTA</div>
+                    <div class="text-xs font-mono font-bold text-white mt-0.5">5614 6818 5569 7169</div>
+                    <div class="text-[11px] text-emerald-400 font-semibold">Kamoliddin Valiyev</div>
+                </div>
+                <button onclick="copyCard()" class="bg-[#1E2E26] text-white px-3 py-1.5 rounded-lg text-xs font-semibold flex items-center gap-1">
+                    <i data-lucide="copy" class="w-3.5 h-3.5 text-emerald-400"></i>
+                    <span>Nusxa</span>
+                </button>
